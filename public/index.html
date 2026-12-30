@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="bs">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kurs | Konverter valuta</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f3eb;color:#153e35;font:16px system-ui;display:grid;place-items:center;min-height:100svh;padding:20px}
+main{width:min(100%,490px)}
+header,section{display:flex;justify-content:space-between;align-items:center;gap:10px}
+header{font-size:14px;margin-bottom:28px}
+b{font-size:24px}
+article{background:#10463d;color:white;border-radius:26px;padding:clamp(20px,5vw,36px)}
+h1{font-size:clamp(26px,6vw,36px);letter-spacing:-1px;margin:0 0 32px}
+label,small{color:#c2ded4}
+section{margin:8px 0}
+input,output{width:0;flex:1;font:bold 30px system-ui;background:none;color:white;border:none;overflow-wrap:anywhere}
+select,button{background:#e4fa98;color:#143d36;border:none;border-radius:30px;padding:12px;font:bold 16px system-ui;cursor:pointer}
+button{display:block;margin:12px auto;font-size:22px;width:50px;height:50px}
+hr{border:none;border-top:1px solid #ffffff38;margin:26px 0 18px}
+footer{text-align:center;font-size:14px;margin:22px 0}
+</style>
+<main>
+<header><b>⇄ Kurs</b><span id="date"></span></header>
+<article>
+<h1>Konverter valuta</h1>
+<label for="amount">Iznos</label>
+<section><input id="amount" type="number" min="0" step="any" value="100"><select id="from" aria-label="Iz valute" disabled></select></section>
+<button id="swap" aria-label="Zamijeni valute" disabled>⇅</button>
+<label for="result">Protuvrijednost</label>
+<section><output id="result">–</output><select id="to" aria-label="U valutu" disabled></select></section>
+<hr>
+<small id="status" role="status">Učitavam kurseve…</small>
+</article>
+<footer>Izvor podataka · Frankfurter</footer>
+</main>
+<script src="js/app.js"></script>
+</html>
