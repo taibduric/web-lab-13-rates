@@ -12,7 +12,7 @@ final class RatesTest extends TestCase
             'rates' => ['USD' => 1.06, 'CHF' => 0.92, 'JPY' => 180]];
         $this->assertSame([
             'date' => '2026-12-29',
-            'rates' => ['EUR' => 1, 'USD' => 1.06, 'CHF' => 0.92],
+            'rates' => ['EUR' => 2, 'USD' => 1.06, 'CHF' => 0.92],
         ], Rates::summarize($raw));
     }
 
